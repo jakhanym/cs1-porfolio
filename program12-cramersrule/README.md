@@ -15,7 +15,7 @@ This program uses Cramer’s Rule to find the solution of a system of three line
 - How to use two dimensional lists
 - How to use access matrices through its index
 
-##Future Improvements
+## Future Improvements
 - Work with larger arrays
 - Include other equation types to work with (other than linear)
 
