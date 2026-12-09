@@ -1,7 +1,6 @@
 # Project Reflection
 
-## Project Name
-Loan Payment
+## Loan Payment
 
 ## Why I Chose This Project
 
