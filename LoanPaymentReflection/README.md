@@ -6,6 +6,8 @@
 
 
 ## What I Learned
+- How to use code to calculate long-term payments
+- How to format/organize loan data
 
 
 ## Hardest Part
@@ -14,4 +16,7 @@
 
 
 ## Skills Demonstrated
-
+- Use definition function
+- Making tables
+- Alignment and spacing 
+- Used for loop in range
