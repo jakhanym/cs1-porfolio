@@ -16,7 +16,7 @@
 
 
 ## Skills Demonstrated
-- Use definition function
+- Definition function
 - Making tables
 - Alignment and spacing 
-- Used for loop in range
+- For loop in range
