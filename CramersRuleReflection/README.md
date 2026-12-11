@@ -18,10 +18,13 @@ For me I struggled with two things: calling my definition in the main program an
 matrices. In order to discover the determinant we had to call the definition several
 times in the main program. I was often confused when calling was necessary or not. As for the
 matrixes there are many formulas that go into finding the determinant, many of which I was seeing
-for the first time. I even got to use operators I had never used to code before, like absolute value.
+for the first time. I even got to use split(), a method I had never used before.
+
 
 ## What I Would Improve
-Some improvements would be
+Some improvements would be maybe formatting my floats in my matrixes neater. I feel that there were
+opportunities where I could have broken down some program to make it more accurate and efficient.
+
 
 ## Skills Demonstrated
 - Cramer’s Rule
