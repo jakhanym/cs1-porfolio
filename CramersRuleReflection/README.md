@@ -3,7 +3,7 @@
 ## Cramer's Rule
 
 ## Why I Chose This Project
-
+I chose this project because it was more recent and my first time using 
 
 ## What I Learned
 - How to use two dimensional lists
