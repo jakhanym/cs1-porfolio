@@ -18,7 +18,8 @@ The most challenging part was deciphering that I needed to use the remainder ope
 While this was one of our shorter programs, it had my classmates and I wracking our brains.
 
 ## What I Would Improve
-
+If I had to make changes or improvements it would be to convert to larger bases, even if meant more
+room for error.
 
 ## Skills Demonstrated
 - Function definitions
